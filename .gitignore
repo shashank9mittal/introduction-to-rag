@@ -1,2 +1,5 @@
 .venv
 .env
+faq.db
+faq.db-shm
+faq.db-wal
